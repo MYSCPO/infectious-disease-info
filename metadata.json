@@ -1,0 +1,6 @@
+{
+  "name": "감염병 관리 누리집",
+  "description": "학교·교육청 감염병 업무를 위한 참고 사이트 모음 링크 허브",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
